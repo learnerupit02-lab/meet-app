@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #111; color: #eee;
+  font-family: system-ui, 'Noto Sans Bengali', sans-serif; }
+.home { min-height: 100%; display: grid; place-items: center; padding: 24px; }
+.card { width: 100%; max-width: 440px; display: flex; flex-direction: column; gap: 14px; }
+.card h1 { margin: 0; font-size: 28px; }
+.card p { margin: 0; color: #aaa; }
+.card input { padding: 12px 14px; border-radius: 8px; border: 1px solid #333; background: #1c1c1c;
+  color: #eee; font-size: 16px; }
+.row { display: flex; gap: 8px; }
+.row input { flex: 1; }
+.btn { padding: 12px 18px; border-radius: 8px; border: 0; font-size: 16px; cursor: pointer;
+  background: #1a73e8; color: #fff; }
+.btn.secondary { background: #2a2a2a; }
+.btn:disabled { opacity: .5; cursor: default; }
+.err { color: #ff8a80; text-align: center; }
+.room { height: 100dvh; display: flex; flex-direction: column; }
+.topbar { display: flex; align-items: center; gap: 12px; padding: 8px 12px; background: #1a1a1a;
+  border-bottom: 1px solid #2a2a2a; flex-wrap: wrap; }
+.topbar .code { font-weight: 600; }
+.topbar .spacer { flex: 1; }
+.hands { color: #fbbc04; font-size: 14px; }
+.room .lk-video-conference { flex: 1; min-height: 0; }
+.prejoin { height: 100dvh; display: grid; place-items: center; }

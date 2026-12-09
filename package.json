@@ -1,0 +1,20 @@
+{
+  "name": "meet-app",
+  "version": "1.0.0",
+  "description": "Google Meet-এর মতো ভিডিও মিটিং ও ক্লাসের অ্যাপ (LiveKit)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@livekit/components-react": "^2.9.26",
+    "@livekit/components-styles": "^1.2.0",
+    "livekit-client": "^2.26.3",
+    "livekit-server-sdk": "^2.20.2",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true
+}
